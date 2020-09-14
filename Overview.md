@@ -5,3 +5,5 @@ The first issue I ran into was the fact that the adjacent cities file had a lot 
 <img src="https://github.com/Daylanq10/CS461_Program1/blob/master/data_info%20copy.jpg" size = 50%>
 
 Included in the page I will give an example of the program running.  I will also include my code for the best first search function as I have set it up to take care of local max/min errors and also allow for backtracking.
+
+![](https://github.com/Daylanq10/CS461_Program1/blob/master/example.jpg)
